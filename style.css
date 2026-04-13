@@ -19,12 +19,23 @@
   transition: all 0.2s ease;
 }
 
+button{
+  transition: all 0.2s ease;
+}
+
+button:hover{
+  transform: scale(1.1);
+}
+.hover:hover{
+  background-color: #fff !important;
+  color: #000 !important;
+}
 
 .dropdown-item:hover,
 .dropdown-item:focus,
 .dropdown-item:active {
-  /* background-color: #b027ff !important;  */
-  color: violet !important;
+  background-color: #1a1a1e !important; 
+  color: #b977f5 !important;
 }
 
 
