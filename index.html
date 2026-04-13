@@ -115,29 +115,16 @@
         <p style="color: OKLAB(0.999994 0.0000455677 0.0000200868 / 0.7);">Vite is a blazing fast frontend build tool powering the next generation of web applications.</p>
 <button type="button" class="btn btn-primar btn-lg text-white" style="border-color: blueviolet;">Get Started</button>
 <button type="button" class="btn btn-lg hover text-white" style="border-color: aliceblue; ;" >View On GitHub</button>
-<div class="mt-5">
-  <div class="command-box border rounded-3 overflow-hidden">
-    
-    <div class="command-tabs d-flex border-bottom border-secondary">
-      <button class="tab-btn active" data-tab="npm">npm</button>
-      <button class="tab-btn" data-tab="yarn">Yarn</button>
-      <button class="tab-btn" data-tab="pnpm">pnpm</button>
-      <button class="tab-btn" data-tab="bun">Bun</button>
-      <button class="tab-btn" data-tab="deno">Deno</button>
-    </div>
-    
-    
-    <div class="command-content p-3 d-flex justify-content-between align-items-center">
-      <code class="text-white">
-        <span class="text-secondary">$</span>
-        <span id="command-text">npm create vite@latest</span>
-      </code>
-      <button class="copy-btn btn btn-sm" onclick="copyCommand()">
-        <i class="fa-regular fa-copy"></i>
-      </button>
-    </div>
-  </div>
-</div>
+<div class="code-box">
+          <div class="tabs">
+            <span class="active" data-cmd="$ npm create vite@latest">npm</span>
+            <span data-cmd="$ yarn create vite">Yarn</span>
+            <span data-cmd="$ pnpm create vite">pnpm</span>
+            <span data-cmd="$ bun create vite">Bun</span>
+            <span data-cmd="$ deno init --npm vite">Deno</span>
+          </div>
+          <div class="code" id="codeDisplay">$ npm create vite@latest</div>
+        </div>
 
     </div>
     <div class="border-0 border-start p-5 col" style="border-color: #3B3440 !important">
@@ -621,5 +608,16 @@
 </section>
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" ...>
 <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" ...></script>
+<script>
+  const tabs = document.querySelectorAll(".tabs span");
+      const codeDisplay = document.getElementById("codeDisplay");
+      tabs.forEach((tab) => {
+        tab.addEventListener("click", () => {
+          tabs.forEach((t) => t.classList.remove("active"));
+          tab.classList.add("active");
+          codeDisplay.textContent = tab.dataset.cmd;
+        });
+      });
+</script>
 </body>
 </html>
