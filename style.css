@@ -1,0 +1,189 @@
+.fa-brands{
+    font-size: 18px;
+}
+.gray{
+    filter: grayscale(100) brightness(0) invert(1);
+}
+
+
+
+.dropdown-menu {
+  background-color: #000 !important;
+  border: 1px solid #333 !important;
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.4) !important;
+}
+
+
+.dropdown-item {
+  color: #e0e0e0 !important;
+  transition: all 0.2s ease;
+}
+
+
+.dropdown-item:hover,
+.dropdown-item:focus,
+.dropdown-item:active {
+  /* background-color: #b027ff !important;  */
+  color: violet !important;
+}
+
+
+.dropdown-divider {
+  border-top-color: #444 !important;
+}
+
+
+.navbar .dropdown-toggle::after {
+  color: #fff !important;
+}
+
+
+.search-box {
+  display: flex;
+  align-items: center;
+  background-color: #242529;
+  border: 1px solid #3a3b42;
+  border-radius: 8px;
+  padding: 6px 12px;
+  gap: 8px;
+  transition: all 0.2s ease;
+  cursor: text;
+}
+
+.search-box:hover,
+.search-box:focus-within {
+  border-color: #5a5b62;
+  background-color: #2a2b30;
+}
+
+.search-box:focus-within {
+  \ 
+  box-shadow: 0 0 0 3px rgba(176, 39, 255, 0.1);
+}
+
+.search-icon {
+  color: #888;
+  font-size: 14px;
+}
+
+.search-input {
+  border: none;
+  background: transparent;
+  /* color: #fff; */
+  font-size: 12px;
+  padding: 3px 0;
+  width: 50px;
+  outline: none;
+  color: #16171D;
+  /* background-color: #16171D; */
+}
+
+.search-input::placeholder {
+  color: #888;
+}
+
+.search-shortcut {
+  background-color: #1a1b1e;
+  border: 1px solid #3a3b42;
+  border-radius: 4px;
+  padding: 2px 6px;
+  font-size: 12px;
+  color: #888;
+  font-family: inherit;
+  margin-left: auto;
+}
+
+.testimonial-card {
+  background-color: #1c1d22;
+  border: 1px solid #2a2b30;
+  border-radius: 12px;
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.testimonial-card:hover {
+  border-color: #b027ff; 
+  transform: translateY(-4px);
+  box-shadow: 0 8px 24px rgba(176, 39, 255, 0.15);
+}
+
+.testimonial-card p {
+  color: #d0d0d5;
+  font-size: 0.95rem;
+  line-height: 1.6;
+}
+.card-dimmed {
+  opacity: 0.45;               
+  transition: opacity 0.3s ease; 
+}
+
+.card-dimmed:hover {
+  opacity: 0.8;                
+}
+
+.command-box {
+  background-color: #1c1d22;
+  border: 1px solid #2a2b30 !important;
+  max-width: 700px;
+}
+
+.command-tabs {
+  background-color: #242529;
+  padding: 0 12px;
+  gap: 4px;
+}
+
+.tab-btn {
+  background: transparent;
+  border: none;
+  color: #888;
+  padding: 12px 16px;
+  font-size: 14px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  border-bottom: 2px solid transparent;
+}
+
+.tab-btn:hover {
+  color: #fff;
+  background-color: rgba(176, 39, 255, 0.1);
+}
+
+.tab-btn.active {
+  color: #b027ff;
+  border-bottom-color: #b027ff;
+  background-color: rgba(176, 39, 255, 0.05);
+}
+
+.command-content {
+  background-color: #16171d;
+  min-height: 60px;
+}
+
+.command-content code {
+  font-family: 'JetBrains Mono', 'Fira Code', monospace;
+  font-size: 14px;
+}
+
+.copy-btn {
+  color: #888;
+  background: transparent;
+  border: 1px solid #3a3b42;
+  border-radius: 6px;
+  padding: 6px 12px;
+  transition: all 0.2s;
+}
+
+.copy-btn:hover {
+  background-color: #2a2b30;
+  color: #fff;
+  border-color: #b027ff;
+}
+
+.copy-btn.copied {
+  background-color: #b027ff;
+  color: #fff;
+  border-color: #b027ff;
+}
+.dropdown:hover .dropdown-menu {
+  display: block;
+}

@@ -1,0 +1,625 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <script src="https://kit.fontawesome.com/3ce03ba2a8.js" crossorigin="anonymous"></script>
+</head>
+<body style="background-color: #16171d;">
+    <!-- Navbar -->
+     <nav class="navbar navbar-expand-lg bg-body-tertiary container border border-bottom-0  p-0" style="background-color: #16171d;  border-color: #3B3440 !important">
+  <div class="container px-3 py-2" style="background-color: #16171d;" >
+    <a class="navbar-brand text-white" href="#">VITE(⚡)</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarSupportedContent">
+      <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+        <li class="nav-item">
+          <a class="nav-link active text-white" aria-current="page" href="#" >Guide</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link active text-white" aria-current="page" href="#">Config</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link active text-white" aria-current="page" href="#">Plugins</a>
+        </li>
+
+        <li class="nav-item dropdown">
+          <a class="nav-link dropdown-toggle/ text-white" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">   
+            Resources <i class="fa-solid fa-angle-down"></i>
+          </a>
+          <ul class="dropdown-menu">
+            <li><a class="dropdown-item" href="#">Team</a></li>
+            <li><a class="dropdown-item" href="#">Blog</a></li>
+            <li><a class="dropdown-item" href="#">Releases</a></li>
+            <li><a class="dropdown-item" href="#">Acknowledgments</a></li>
+            <li><a class="dropdown-item" href="#">Plugin Registry</a></li>
+            <li><a class="dropdown-item" href="#">Acknowledgements</a></li>            
+
+            <li><hr class="dropdown-divider"></li>
+            <li><a class="dropdown-item" href="#"></a></li>
+            <li><a class="dropdown-item" href="#">Bluesky</a></li>
+            <li><a class="dropdown-item" href="#">Mastodon</a></li>
+            <li><a class="dropdown-item" href="#">X</a></li>
+            <li><a class="dropdown-item" href="#">Discord Chat</a></li>
+            <li><a class="dropdown-item" href="#">Awesome vite</a></li>
+            <li><a class="dropdown-item" href="#">Viteconf</a></li>
+            <li><a class="dropdown-item" href="#">DEV Community</a></li>
+          </ul>
+        </li>
+        <li class="nav-item dropdown">
+          <a class="nav-link dropdown-toggle text-white" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+            v8.0.8
+          </a>
+          <ul class="dropdown-menu">
+            <li><a class="dropdown-item" href="#">Changelog</a></li>
+            <li><a class="dropdown-item" href="#">Contributing</a></li>
+            <li><hr class="dropdown-divider"></li>
+            <li><a class="dropdown-item" href="#">Unreleased Docs</a></li>
+             <li><a class="dropdown-item" href="#">Vite 7 Docs</a></li>
+             <li><a class="dropdown-item" href="#">Vite 6 Docs</a></li>
+             <li><a class="dropdown-item" href="#">Vite 5 Docs</a></li>
+             <li><a class="dropdown-item" href="#">Vite 4 Docs</a></li>
+             <li><a class="dropdown-item" href="#">Vite 3 Docs</a></li>
+             <li><a class="dropdown-item" href="#">Vite 2 Docs</a></li>
+          </ul>
+        </li>
+
+      </ul>
+      <form class="d-flex" role="search">
+  <div class="search-box">
+    <i class="fa-solid fa-magnifying-glass search-icon"></i>
+    <input type="search" placeholder="Search" class="search-input" aria-label="Search">
+    <kbd class="search-shortcut">Ctrl K</kbd>
+  </div>
+</form>
+      <div class="nav-item dropdown">
+          <a class="nav-link dropdown-toggle text-white mx-4" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+            LAN
+          </a>
+          <ul class="dropdown-menu">
+            <li><a class="dropdown-item" href="#">English</a></li>
+            <li><a class="dropdown-item" href="#">Español</a></li>
+            <li><a class="dropdown-item" href="#">Português</a></li>
+            <li><a class="dropdown-item" href="#">日本語</a></li>
+                <li><a class="dropdown-item" href="#">中文</a></li>
+                <li><a class="dropdown-item" href="#">한국어</a></li>
+                <li><a class="dropdown-item" href="#">Français</a></li>
+                <li><a class="dropdown-item" href="#">Deutsch</a></li>
+                <li><a class="dropdown-item" href="#">Русский</a></li>
+          </ul>
+        </div>
+        <div >
+            <i class="fa-brands fa-bluesky text-white me-2"></i>
+            <i class="fa-brands fa-mastodon text-white me-2"></i>
+            <i class="fa-brands fa-x-twitter text-white me-2"></i>
+            <i class="fa-brands fa-discord text-white me-2"></i>
+            <i class="fa-brands fa-github text-white "></i>
+        </div>
+
+
+    </div>
+  </div>
+</nav>
+
+<!-- Section 1 -->
+ 
+<section class="container border border-bottom-0 row m-0 p-0 m-auto row-cols-lg-2 text-white" style="border-color: #3B3440 !important">
+    <div class="border-0 p-5 col" style="border-color: #3B3440 !important">
+        <span>By VOID(0)</span> 
+        <h1 style="font-size: 60px; font-family: sans-serif;">The Build Tool for the Web</h1>
+        <p style="color: OKLAB(0.999994 0.0000455677 0.0000200868 / 0.7);">Vite is a blazing fast frontend build tool powering the next generation of web applications.</p>
+<button type="button" class="btn btn-primar btn-lg text-white" style="border-color: blueviolet;">Get Started</button>
+<button type="button" class="btn btn-primar btn-lg" style="background-color: aliceblue;">View On GitHub</button>
+<div class="mt-5">
+  <div class="command-box border rounded-3 overflow-hidden">
+    
+    <div class="command-tabs d-flex border-bottom border-secondary">
+      <button class="tab-btn active" data-tab="npm">npm</button>
+      <button class="tab-btn" data-tab="yarn">Yarn</button>
+      <button class="tab-btn" data-tab="pnpm">pnpm</button>
+      <button class="tab-btn" data-tab="bun">Bun</button>
+      <button class="tab-btn" data-tab="deno">Deno</button>
+    </div>
+    
+    
+    <div class="command-content p-3 d-flex justify-content-between align-items-center">
+      <code class="text-white">
+        <span class="text-secondary">$</span>
+        <span id="command-text">npm create vite@latest</span>
+      </code>
+      <button class="copy-btn btn btn-sm" onclick="copyCommand()">
+        <i class="fa-regular fa-copy"></i>
+      </button>
+    </div>
+  </div>
+</div>
+
+    </div>
+    <div class="border-0 border-start p-5 col" style="border-color: #3B3440 !important">
+        <div class="card text-bg-dark">
+  <img src="media/vite2.gif" alt="">
+  <div class="card-img-overlay">
+    <h5 class="card-title"></h5>
+    <p class="card-text"></p>
+    <p class="card-text"><small></small></p>
+  </div>
+</div>
+    </div>
+</section>
+
+<!-- Section 2 -->
+<section class="container border border-bottom-0  row m-0 p-0 m-auto row-cols-lg-1 " style="border-color: #3B3440 !important">
+    <div class="border-0 p-5 col text-white" style="border-color: #3B3440 !important" >
+        <h6 style="font-size: 20px;">
+             Trusted by the world's best software teams
+
+        </h6> 
+    </div>
+</section>
+<!-- Section 3 -->
+<section class="container border row m-0 p-0 m-auto row-cols-lg-6 row-cols-sm-3"  style="border-color: #3B3440 !important">
+    <div class="border-0 p-3 col d-flex align-items-center justify-content-center"  style="border-color: #3B3440 !important">
+     <img src="media/openai.svg" class="col-12 gray " alt="...">
+    </div>
+    <div class="border p-5 col"  style="border-color: #3B3440 !important">
+       <img src="media/shopify.svg" class="col-12 gray" alt="...">
+    </div>
+    <div class="border p-5 col"  style="border-color: #3B3440 !important">
+        <img src="media/stripe.svg" class="col-12 gray" alt="...">
+    </div>
+    <div class="border p-5 col"  style="border-color: #3B3440 !important">
+        <img src="media/linear.svg" class="col-12 gray" alt="...">
+    </div>
+    <div class="border p-5 col"  style="border-color: #3B3440 !important">
+        <img src="media/clickup (1).svg" class="col-12 gray" alt="...">
+    </div>
+    <div class="border p-5 col"  style="border-color: #3B3440 !important">
+        <img src="media/wiz.svg" class="col-12 gray" alt="...">
+    </div>
+</section>
+<!-- Section 4 -->
+<section class="container border row m-0 p-0 m-auto row-cols-lg-1 "  style="border-color: #3B3440 !important">
+    <div class="border-0 p-5 col text-white">
+        <h2 style="font-size: 48px; text-align: center;">
+            Redefining developer <br>experience
+        </h2>
+        <p style="text-align: center;">
+            Vite makes web development enjoyable again
+        </p>
+    </div>
+</section>
+<!-- Section 5 -->
+<section class="container border row m-0 p-0 m-auto row-cols-lg-2 row-cols-1"  style="border-color: #3B3440 !important">
+    <div class="border-0 border-end col text-white p-0"  style="border-color: #3B3440 !important" >
+      <div class="p-5">
+
+        <h5 style="font-size: 24;">Instant Server Start</h5>
+        <p>On demand source file serving over native ESM, with blazing fast dependency pre-bundling.</p>
+      </div>
+      
+        <div class="p-5" style="background-image: url(media/vite-featurepanel-1-background.BHnDg8j4.jpg); background-size: cover; background-position: center;" >
+
+          <img src="media/vite-featurepanel-1-terminal.CQVUoUSU.svg" class="img-fluid" alt="  ..." > 
+        </div>
+    </div> 
+    <div class="border-0 p-5 col text-white ">
+         <h5 style="font-size: 24;">Lighting Fast HMR</h5>
+        <p>Instantly reflect changes as you save, no matter how big your app is.</p>
+        <img src="media/vite-featurepanel-2-terminal.ChpAU6sR.png" class="img-fluid" alt="..." > 
+    </div> 
+    </div>
+</section>
+<!-- Section 6 -->
+<section class="container border row m-0 p-0 m-auto row-cols-lg-2 row-cols-1"  style="border-color: #3B3440 !important">
+    <div class="border-0 border-end col text-white"  style="border-color: #3B3440 !important" >
+         <h5 style="font-size: 24;">Rich Features Out of the Box</h5>
+        <p>TypeScript, JSX, CSS, Workers, WebAssembly... and more just a plugin away.</p>
+        <img src="media/viteee.gif" class="img-fluid" alt="..." > 
+    </div>
+    <div class="border p-5 col"  style="border-color: #3B3440 !important">
+<div class="border p-5 col text-white" style="background-image: url(media/footer-background.BIgtbvhx.jpg)" >
+        <h5 style="font-size: 24;">Optimized Build</h5>
+        <p>Advanced tree-shaking, built-in minification, fine-grained chunking control powered by Rolldown.</p>
+        <img src="media/vite-featurepanel-4-terminal.BRnxuy_J.svg" class="img-fluid" alt="..." > 
+    </div>
+</section>
+<!-- Section 7 -->
+<section class="container border row m-0 p-0 m-auto row-cols-lg-1" style="border-color: #3B3440 !important">
+    <div class="border p-5 col text-white"  style="border-color: #3B3440 !important">
+        <h2 style="font-size: 48px; text-align: center;">
+          A shared Foundation <br> to build upon
+        </h2> 
+    </div>
+</section>
+<!-- Section 8 -->
+<section class="container border row m-0 p-0 m-auto row-cols-lg-2 row-cols-1 "  style="border-color: #3B3440 !important">
+    <div class="border p-5 col text-white"  style="border-color: #3B3440 !important">
+          <h5 style="font-size: 24; ">Flexible Plugin System</h5>
+        <p>Vite plugins extends Rollup's well-designed plugin interface with a few extra Vite-specific options.</p>
+        <img src="media/vitttee (1).gif" class="img-fluid" alt="..." > 
+    </div>
+    <div class="border p-5 col text-white"  style="border-color: #3B3440 !important">
+          <h5 style="font-size: 24; ">Fully typed API</h5>
+        <p>Designed to be built on top of</p>
+        <img src="media/vite-typed-api.B7gyuuaS.svg" class="img-fluid" alt="..." style="background-image: url(media/footer-background.BIgtbvhx.jpg);"> 
+    </div>
+</section>
+<!-- Section 9 -->
+<section class="container border row m-0 p-0 m-auto row-cols-lg-2 row-cols-1"  style="border-color: #3B3440 !important">
+    <div class="border p-5 col text-white"  style="border-color: #3B3440 !important">
+          <h5 style="font-size: 24;  ">First class SSR Support</h5>
+        <p>It's never been easier to setup custom SSR (Server-Side Rendering), or build your own SSR framework.
+</p>
+        <img src="media/vite-ssr-support.DvdwoLgL.png" class="img-fluid" alt="..." > 
+    </div>
+    <div class="border p-5 col text-white"  style="border-color: #3B3440 !important">
+                <h5 style="font-size: 24;">Continuous ecosystem integration</h5>
+        <p>Our CI continuously tests Vite changes against downstream projects, allowing us to improve Vite with stability and confidence.
+</p>
+        <img src="media/vite-ci.rfkpyz0p (1).svg" class="img-fluid" alt="..." > 
+    </div>
+</section>
+<!-- Section 10 -->
+<section class="container border row m-0 p-0 m-auto row-cols-lg-1 "  style="border-color: #3B3440 !important">
+    <div class="border p-5 col text-white"  style="border-color: #3B3440 !important">
+        <h2>
+            Powering your favorite <br> frameworks and tools
+        </h2>
+    </div>
+</section>
+<!-- Section 11 -->
+<section class="container border row m-0 p-0 m-auto row-cols-lg-1 "  style="border-color: #3B3440 !important">
+    <div class="border p-5 col"  style="border-color: #3B3440 !important">
+        <img src="media/vite-frameworks.D3X8o4O8.png" class="img-fluid" alt="...">
+    </div>
+</section>
+<!-- Section 12 -->
+<section class="container border row m-0 p-0 m-auto row-cols-lg-1 "  style="border-color: #3B3440 !important">
+    <div class="border p-5 col text-white"  style="border-color: #3B3440 !important">
+         
+            <h3 style="font-size: 40px; ">
+                Loved By the Community
+            </h3>
+            <p>Don't take our word for it - listen to what <br> Vite community members have to say.</p>
+            
+\
+  
+  <!-- Section 13:  -->
+  <div class="row g-4"  style="border-color: #3B3440 !important">
+    
+    <!-- Card 1 -->
+    <div class="col-lg-4 col-md-6"  style="border-color: #3B3440 !important">
+      <div class="testimonial-card h-100 p-4" >
+        <p class="mb-4">I'm loving what Vite enables. We've found building SolidStart that it is less a metaframework but a system of symbiotic Vite plugins. While built with SolidJS in mind, they should scale from our simplest template to opinionated starter. We're building an ecosystem on Vite.</p>
+        <div class="d-flex align-items-center gap-3">
+          <img src="media/8Piov0f6_400x400 (1).jpg" class="rounded-circle" width="40" height="40" alt="Ryan Carniato">
+          <div>
+            <div class="fw-semibold text-white">Ryan Carniato</div>
+            <small class="text-secondary">@RyanCarniato</small>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Card 2 -->
+    <div class="col-lg-4 col-md-6"  style="border-color: #3B3440 !important">
+      <div class="testimonial-card h-100 p-4">
+        <p class="mb-4">It's also a great platform to build a framework on since it provides a pluggable dev environment. Community is amazing too.</p>
+        <div class="d-flex align-items-center gap-3">
+          <img src="media/BzaOWhs1_400x400.jpg" class="rounded-circle" width="40" height="40" alt="Mark Dalgleish">
+          <div>
+            <div class="fw-semibold text-white">Mark Dalgleish</div>
+            <small class="text-secondary">@markdalgleish</small>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Card 3 -->
+    <div class="col-lg-4 col-md-6">
+      <div class="testimonial-card h-100 p-4">
+        <p class="mb-4">I am so excited to see so many great frameworks teaming up on top of vite. So many will benefit. ❤️ to the vite team.</p>
+        <div class="d-flex align-items-center gap-3">
+          <img src="media/f73b3687ff39b795db05fcaf35972270_400x400.jpeg" class="rounded-circle" width="40" height="40" alt="Dion Almaër">
+          <div>
+            <div class="fw-semibold text-white">Dion Almaër</div>
+            <small class="text-secondary">@dalmaer</small>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Card 4 -->
+    <div class="col-lg-4 col-md-6">
+      <div class="testimonial-card h-100 p-4">
+        <p class="mb-4">Vite is basically the united nations of JavaScript at this point. I'll be there as a representative of Svelrelandia</p>
+        <div class="d-flex align-items-center gap-3">
+          <img src="media/bFyXy8Pu_400x400.jpeg" class="rounded-circle" width="40" height="40" alt="Rich Harris">
+          <div>
+            <div class="fw-semibold text-white">Rich Harris</div>
+            <small class="text-secondary">@Rich_Harris</small>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Card 5 -->
+    <div class="col-lg-4 col-md-6">
+      <div class="testimonial-card h-100 p-4">
+        <p class="mb-4">Every time I suspect I've hit the bounds of what Vite can do, I end up being wrong.</p>
+        <div class="d-flex align-items-center gap-3">
+          <img src="media/Sc9ehtAr_400x400.jpg" class="rounded-circle" width="40" height="40" alt="Jason Miller">
+          <div>
+            <div class="fw-semibold text-white">Jason Miller</div>
+            <small class="text-secondary">@_developit</small>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Card 6 -->
+    <div class="col-lg-4 col-md-6">
+      <div class="testimonial-card h-100 p-4">
+        <p class="mb-4">Vite is gonna eat the (JavaScript) world.</p>
+        <div class="d-flex align-items-center gap-3">
+          <img src="media/gXgT-jxL_400x400.jpg" class="rounded-circle" width="40" height="40" alt="Christoph Nakazawa">
+          <div>
+            <div class="fw-semibold text-white">Christoph Nakazawa</div>
+            <small class="text-secondary">@cpojer</small>
+          </div>
+        </div>
+      </div>
+    </div>
+
+       <!-- Card 7 -->
+    <div class="col-lg-4 col-md-6">
+      <div class="testimonial-card h-100 p-4 card-dimmed">
+        <p class="mb-4">Each and every time i use vite, i feel a true sense of pride and unbrided joy.</p>
+        <div class="d-flex align-items-center gap-3">
+          <img src="media/Humankind logo.svg" class="rounded-circle" width="40" height="40" alt="Christoph Nakazawa">
+          <div>
+            <div class="fw-semibold text-white">Christoph Nakazawa</div>
+            <small class="text-secondary">@cpojer</small>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Card 8 -->
+    <div class="col-lg-4 col-md-6">
+      <div class="testimonial-card h-100 p-4 card-dimmed">
+        <p class="mb-4">Vite has been a game changer for the industry.</p>
+        <div class="d-flex align-items-center gap-3">
+          <img src="media/HVkULegC_400x400.jpg" class="rounded-circle" width="40" height="40" alt="David Cramer">
+          <div>
+            <div class="fw-semibold text-white">David Cramer</div>
+            <small class="text-secondary">@zeeg</small>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Card 9 -->
+    <div class="col-lg-4 col-md-6">
+      <div class="testimonial-card h-100 p-4 card-dimmed">
+        <p class="mb-4">Wow, wow, wow, wow, wow, Vite is..... Vite is.... Wow 😮‍💨🙏</p>
+        <div class="d-flex align-items-center gap-3">
+          <img src="media/13629190.jpg" class="rounded-circle" width="40" height="40" alt="Nikolaj">
+          <div>
+            <div class="fw-semibold text-white">Nikolaj</div>
+            <small class="text-secondary">@lopugit</small>
+          </div>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</section>
+             
+    </div>
+</section>
+<!-- Section 13 -->
+<section class="container border row m-0 p-0 m-auto row-cols-lg-2 "  style="border-color: #3B3440 !important">
+    <div class=" p-5 col text-white">
+        <h3>
+            Free and Open Source
+        </h3>
+        <p>
+            Vite is MIT Licensed and will always be free and open source. This is made possible by our contributors and these companies:
+        </p><br><br><br>
+        <button type="button" class="btn btn-primary btn-lg textwhite">Become a Sponsor</button>
+    </div>
+    <div class=" p-5 col">
+        <img src="media/vite-by-voidzero.D7bblMgo.png" class="img-fluid" alt="">
+    </div>
+</section>
+<!-- Section 14 -->
+<section class="container border row m-0 p-0 m-auto row-cols-lg-1 "  style="border-color: #3B3440 !important">
+    <div class="border-0 p-5 col text-white" >
+        <p>In Parternership with.</p>
+    </div>
+</section>
+<!-- Section 15 -->  
+<section class="container border row m-0 p-0 m-auto row-cols-lg-2 row-cols-1 "  style="border-color: #3B3440 !important">
+     <div class="border-0 p-3 col d-flex align-items-center justify-content-center">
+     <img src="media/labs.svg" class="col-12 gray " alt="...">
+    </div>
+    <div class="border-0 p-5 col">
+       <img src="media/shopify.svg" class="col-12 gray" alt="...">
+</section>
+<!-- Section 16 -->
+<section class="container border row m-0 p-0 m-auto row-cols-lg-1 "  style="border-color: #3B3440 !important">
+    <div class="border-0 p-5 col text-white">
+        <p>
+            Platinum Sponsors
+        </p>
+    </div>
+</section>
+<!-- section 17 -->
+<section class="container border  border-info row m-0 p-0 m-auto row-cols-lg-3"  style="border-color: #3B3440 !important">
+    <div class="border-0 p-3 col d-flex align-items-center justify-content-center">
+     <img src="media/storyblok.png" class="col-12 gray " alt="...">
+    </div>
+    <div class="border-0 p-5 col">
+       <img src="media/coderabbit_.png" class="col-12 gray" alt="...">
+    </div>
+    <div class="border-0 p-5 col">
+        <img src="media/greptile.png" class="col-12 gray" alt="...">
+    </div>
+    <div class="border-0  p-5 col">
+        <img src="media/railway.svg" class="col-12 gray" alt="...">
+    </div>
+    <div class="border-0 p-5 col">
+        <img src="media/serpapi.png" class="col-12 gray" alt="...">
+    </div>
+    
+</section>
+<!-- Section 18 -->
+<section class="container border row m-0 p-0 m-auto row-cols-lg-1 text-white"  style="border-color: #3B3440 !important">
+    <div class="border-0 p-5 col">
+      <p>Gold sponsors</p>
+    </div>
+</section>
+<!-- Section 19 -->
+<section class="container border  border-info row m-0 p-0 m-auto row-cols-lg-5 "  style="border-color: #3B3440 !important">
+    <div class="border-0 p-5 col d-flex align-items-center justify-content-center">
+        <img src="media/mux.svg" class="col-12 gray">
+    </div>
+    <div class="border-0 p-5 col">
+        <img src="media/nx (1).svg" class="col-12 gray" alt="">
+    </div>
+    <div class="border-0 p-5 col">
+        <img src="media/transloadit.png" class="col-12 gray" alt="">
+    </div>
+    <div class="border-0 p-5 col">
+        <img src="media/handsontable.svg" class="col-12 gray" alt="">
+    </div>
+    <div class="border-0 p-5 col">
+        <img src="media/mojam.svg" class="col-12 gray" alt="">
+    </div>
+    <div class="border-0 p-5 col">
+        <img src="media/convex.svg" class="col-12 gray" alt="">
+    </div>
+    <div class="border-0 p-5 col">
+        <img src="media/tonkotsu.png" class="col-12 gray" alt="">
+    </div>
+    <div class="border-0 p-5 col">
+        <img src="media/catalyst.svg" class="col-12 gray" alt="">
+    </div>
+    <div class="border-0 p-5 col">
+        <img src="media/zephyr_cloud.png" class="col-12 gray" alt="">
+    </div>
+    <div class="border-0 p-5 col">
+        <img src="media/sanity.svg" class="col-12 gray" alt="">
+    </div>
+    <div class="border-0 p-5 col">
+        <img src="media/follower24.svg" class="col-12 gray" alt="">
+    </div>
+    <div class="border-0 p-5 col">
+        <img src="media/whychoose 3.png" class="col-12 gray" alt="">
+    </div>
+    <div class="border-0 p-5 col">
+        <img src="" class="img-fluid">
+    </div>
+    <div class="border-0 p-5 col"></div>
+    <div class="border-0 p-5 col"></div>
+</section>
+<!-- Section 20 -->
+<section class="container border row m-0 p-0 m-auto row-cols-lg-1 " style="border-color: #3B3440 !important">
+    <div class="border-0 p-5 col text-white" style="background-image: url(media/footer-background.BIgtbvhx.jpg);">
+      <h6 style="font-size: 40px; text-align: center;">
+          Start Building with Vite
+      </h6>
+      <p style="text-align: center;">
+        Prepare for a development environment that can <br> finally keep pace with the speed of your mind.
+      </p>
+       <button class="btn btn-light d-block mx-auto mt-4">Get Started</button>
+    </div>
+</section>
+    <!-- Section 21 -->
+<section class="container border row m-0 p-0 m-auto row-cols-lg-1 "  style="border-color: #3B3440 !important">
+    <div class="border-0 p-5 col">
+       
+<section class="container py-5">
+  <div class="row gy-4">
+    
+    
+    <div class="col-lg-3 col-md-6">
+      <h6 class="text-uppercase mb-3" style="color: #888; font-size: 0.85rem;">VITE</h6>
+      <ul class="list-unstyled">
+        <li class="mb-2"><a href="#" class="text-white text-decoration-none">Guide</a></li>
+        <li class="mb-2"><a href="#" class="text-white text-decoration-none">Config</a></li>
+        <li class="mb-2"><a href="#" class="text-white text-decoration-none">Plugins</a></li>
+      </ul>
+    </div>
+
+    
+    <div class="col-lg-3 col-md-6">
+      <h6 class="text-uppercase mb-3" style="color: #888; font-size: 0.85rem;">RESOURCES</h6>
+      <ul class="list-unstyled">
+        <li class="mb-2"><a href="#" class="text-white text-decoration-none">Team</a></li>
+        <li class="mb-2"><a href="#" class="text-white text-decoration-none">Blog</a></li>
+        <li class="mb-2"><a href="#" class="text-white text-decoration-none">Releases</a></li>
+      </ul>
+    </div>
+
+    
+    <div class="col-lg-3 col-md-6">
+      <h6 class="text-uppercase mb-3" style="color: #888; font-size: 0.85rem;">VERSIONS</h6>
+      <ul class="list-unstyled">
+        <li class="mb-2"><a href="#" class="text-white text-decoration-none">Unreleased Docs</a></li>
+        <li class="mb-2"><a href="#" class="text-white text-decoration-none">Vite 7 Docs</a></li>
+        <li class="mb-2"><a href="#" class="text-white text-decoration-none">Vite 6 Docs</a></li>
+        <li class="mb-2"><a href="#" class="text-white text-decoration-none">Vite 5 Docs</a></li>
+        <li class="mb-2"><a href="#" class="text-white text-decoration-none">Vite 4 Docs</a></li>
+        <li class="mb-2"><a href="#" class="text-white text-decoration-none">Vite 3 Docs</a></li>
+        <li class="mb-2"><a href="#" class="text-white text-decoration-none">Vite 2 Docs</a></li>
+      </ul>
+    </div>
+
+    
+    <div class="col-lg-3 col-md-6">
+      <h6 class="text-uppercase mb-3" style="color: #888; font-size: 0.85rem;">SOCIAL</h6>
+      <ul class="list-unstyled">
+        <li class="mb-2">
+          <a href="#" class="text-white text-decoration-none d-inline-flex align-items-center gap-2">
+            <i class="fa-brands fa-github"></i> GitHub
+          </a>
+        </li>
+        <li class="mb-2">
+          <a href="#" class="text-white text-decoration-none d-inline-flex align-items-center gap-2">
+            <i class="fa-brands fa-discord"></i> Discord
+          </a>
+        </li>
+        <li class="mb-2">
+          <a href="#" class="text-white text-decoration-none d-inline-flex align-items-center gap-2">
+            <i class="fa-brands fa-bluesky"></i> Bluesky
+          </a>
+        </li>
+        <li class="mb-2">
+          <a href="#" class="text-white text-decoration-none d-inline-flex align-items-center gap-2">
+            <i class="fa-brands fa-x-twitter"></i> X.com
+          </a>
+        </li>
+      </ul>
+    </div>
+
+  </div>
+</section>
+    </div>
+</section>
+<!-- Footer -->
+<section class="container border row m-0 p-0 m-auto row-cols-lg-1 "  style="border-color: #3B3440 !important">
+    <div class="border-0 p-5 col text-white">
+        © 2019-present VoidZero Inc. and Vite contributors. (6e585dcb)
+    </div>
+</section>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" ...>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" ...></script>
+</body>
+</html>
